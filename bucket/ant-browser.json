@@ -1,0 +1,39 @@
+{
+    "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
+    "version": "1.9.7",
+    "description": "A desktop browser manager for isolated profiles and browser core management.",
+    "homepage": "https://github.com/black-ant/Ant-Browser",
+    "license": {
+        "identifier": "PolyForm-Noncommercial-1.0.0",
+        "url": "https://github.com/black-ant/Ant-Browser/blob/master/LICENSE"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/black-ant/Ant-Browser/releases/download/v1.9.7/AntBrowser-1.9.7-windows-amd64-portable.zip",
+            "hash": "e797b85caf8f8ee64be526e8411a5df38ca1bf59e92604ef44d967ff1d036403"
+        }
+    },
+    "extract_dir": "AntBrowser-1.9.7-windows-amd64-portable",
+    "bin": [
+        ["ant-chrome.exe", "ant-browser"]
+    ],
+    "shortcuts": [
+        ["ant-chrome.exe", "Ant Browser"]
+    ],
+    "persist": [
+        "config.yaml",
+        "data",
+        "chrome"
+    ],
+    "checkver": {
+        "github": "https://api.github.com/repos/black-ant/Ant-Browser/releases/latest"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/black-ant/Ant-Browser/releases/download/v$version/AntBrowser-$version-windows-amd64-portable.zip"
+            }
+        },
+        "extract_dir": "AntBrowser-$version-windows-amd64-portable"
+    }
+}
